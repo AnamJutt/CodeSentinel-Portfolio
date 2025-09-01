@@ -13,13 +13,14 @@ body{
     background: #fff;
     line-height: 1.6;
 }
+
 .header{
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     padding: 2rem 5%;
-    background-color: #46324D;
+    background-color: #007f73;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -49,26 +50,31 @@ body{
 #menu-icon{
     font-size: 3.6rem;
     color: black;
+    display: none;
     cursor: pointer;
 }
+
 /* Home section */
 .home{
     position: relative;
+    margin-top: 6rem;
     padding: 90px 10% 0;
     justify-content: center;
     display: flex;
     align-items: center;
     height: 100vh;
+    background-color: #111;
+    color: #fff;
 }
 .home-image img{
     width: 25vw;
     border-radius: 50%;
-    box-shadow: 0 0 25px #46324D;
+    /* box-shadow: 0 0 25px #007f73; */
     cursor: pointer;
     transition: 0.4s ease;
 }
 .home-image img:hover{
-    box-shadow: 0 0 25px #46324D, 0 0 35px #46324D, 0 0 45px #46324D;
+    box-shadow: 0 0 25px #007f73, 0 0 35px #007f73, 0 0 45px #007f73;
 }
 .home-content{
     margin-left: 5rem;
@@ -82,10 +88,10 @@ body{
     margin-bottom: 2rem;
 }
 span{
-    color: #46324D;
+    color: #007f73;
 }
 .home-content h1{
-    font-size: 6rem;
+    font-size: 4rem;
     font-weight: 600;
     line-height: 1.3;
 
@@ -97,7 +103,7 @@ span{
     display: inline-block;
     margin-top: 10px;
     padding: 1rem 2.8rem;
-    background-color: #46324D;
+    background-color: #007f73;
     border-radius: 4rem;
     box-shadow: none;
     font-size: 1.4rem;
@@ -107,31 +113,34 @@ span{
     transition: 0.3s ease;
 }
 .btn:hover{
-    box-shadow: 0 0 1.6rem #46324D;
+    box-shadow: 0 0 1.6rem #007f73;
 }
 
 /* ABOUT SECTION */
 .about{
     display: flex;
     align-items: center;
+    /* margin-top: 5rem; */
     justify-content: center;
     gap: 2rem;
-    /* background-color: #46324D; */
+    background-color: #333;
+    color: #fff;
 }
 .about-img img{
     width: 25vw;
     margin-right: 10rem;
     border-radius: 50%;
-    border: 2px solid #46324D;
-    box-shadow: 0 0 25px #46324D;
+    border: 2px solid #007f73;
+    box-shadow: 0 0 25px #007f73;
     cursor: pointer;
     transition: 0.4s ease;
 }
 .about-img img:hover{
-     box-shadow: 0 0 25px #46324D, 0 0 35px #46324D, 0 0 45px #46324D;
+     box-shadow: 0 0 25px #007f73, 0 0 35px #007f73, 0 0 45px #007f73;
 }
 .heading{
-    font-size: 5rem;
+    font-size: 4rem;
+    margin-top: 2rem;
     text-align: center;
 }
 .about-content{
@@ -148,26 +157,33 @@ span{
     font-size: 1.3rem;
     margin: 2rem 0 3rem;
 }
+.about .btn{
+    margin-bottom: 2rem;
+}
 
 /* Skills Section - Progress Bar Style */
 .skills {
-  /* background: #111; dark background for contrast */
-  color: #111;
-  padding: 5rem 10%;
+  color: #fff;
+  padding: 5rem 5%;
   text-align: center;
+  background-color: #111;
 }
 
 .skills .heading {
-  font-size: 3rem;
+  font-size: 4rem;
   margin-bottom: 1rem;
-  color: #111;
+  color: #fff;
 }
 
+.skills h2{
+    font-size: 2.5rem;
+    margin-top: 0.2rem;
+}
 .skills-intro {
   max-width: 700px;
   margin: 0 auto 3rem auto;
   font-size: 1.1rem;
-  color: #111;
+  color: #fff;
   line-height: 1.6;
 }
 
@@ -176,26 +192,28 @@ span{
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 2rem;
 }
-
 .skill {
   width: 100%;
 }
-
 .skill-name {
   display: flex;
   justify-content: space-between;
+  text-align: center;
   font-size: 1.2rem;
   margin-bottom: 0.5rem;
-  color: #111;
+  color: #ededed;
 }
-
+.skill-name i {
+  /* margin-right: 2px;      */
+  font-size: 1.6rem;     
+  flex-shrink: 0;        
+}
 .skill-bar {
   background: #333;
   border-radius: 10px;
   overflow: hidden;
   height: 12px;
 }
-
 .skill-fill {
   height: 100%;
   background: aquamarine; /* accent color */
@@ -205,8 +223,8 @@ span{
 
 /* Projects section */
 .projects{
-    margin-top: 6rem;
-    background: aquamarine;
+    background: #333;
+    color: #fff;
 }
 .project-box{
     background-size: cover;
@@ -219,13 +237,13 @@ span{
 }
 .projects .heading{
     margin-top: 2rem;
-    margin-bottom: 5rem;
+    margin-bottom: 2rem;
 }
 .project-box img{
     width: 15rem;
     border-radius: 5%;
-    border: 3px solid #46324D;
-    box-shadow: 0 0 15px #46324D;
+    border: 3px solid #007f73;
+    box-shadow: 0 0 15px #007f73;
 }
 .wrapper{
     display: grid;
@@ -238,7 +256,7 @@ span{
     background: #ededed;
     border: 0.3rem solid #ededed;
     border-radius: 2rem;
-    margin: 0 2rem;
+    margin: 0 2rem 1rem;
     margin-bottom:2rem ;
     padding: 20px 20px;
     cursor: pointer;
@@ -251,7 +269,7 @@ span{
     transition: 0.3s ease;
 }
 .project-items:hover{
-    border-color: #46324D;
+    border-color: #007f73;
     transform: scale(1.02);
 }
 .project-items h2{
@@ -263,65 +281,72 @@ span{
 }
 
 /* contact section */
-.contact{
-    background-color: #ededed;
-    margin-top: 5rem;
+ .contact{
+    background-color: #111;
 }
 .contact h2{
-    margin-bottom: 3rem;
-    color: #46324D;
+    margin-bottom:0 0 3rem;
+    color: #007f73;
 }
+
 .contact form{
     max-width: 70rem;
-    margin: 1rem auto;
     text-align: center;
-    margin-bottom: 3rem;
 }
+
 .contact form .input-box{
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
 }
 .contact form .input-box input, .contact form textarea{
-    width: 100%;
+    width: 80%;
     padding: 1.5rem;
-    font-size: 1.5rem;
+    font-size: 1.6rem;
     margin: 0.7rem 0;
-    border: 0.2rem solid #46324D;
+    border: 0.1rem solid #007f73;
     border-radius: 0.7rem;
     outline: none;
     resize: none;
 }
+.contact form input:hover,
+.contact form textarea:hover {
+  outline: none;
+  box-shadow: 0 0 1.6rem #007f73;
+}
 .contact form .input-box input{
-    width: 49%;
+    width: 40%;
     margin: 0.7rem 0.35rem;
 }
 .contact form textarea{
-    min-height: 12rem;
+    width: 80%;
+    min-height: 10rem;
 }
 .contact form .btn{
     margin-top: 2rem;
     margin-bottom: 2rem;
-}
+} 
 
+/* footer section */
 .footer{
     position: relative;
     bottom: 0;
-    padding: 40px 0;
+    padding: 20px 0;
     width: 100%;
-    background-color: aquamarine;
+    background-color: #007f73;
 }
 .footer .social{
     text-align: center;
     padding-bottom: 25px;
-    color: #46324D;
+    color: #ededed;
 }
 .footer .social a{
     font-size: 25px;
-    color: #46324D;
+    color: #fff;
+    margin-top: 5rem;
     width: 40px;
     height: 40px;
-    border: 2px solid #46324D;
+    border: 2px solid #007f73;
     line-height: 40px;
     display: inline-block;
     text-align: center;
@@ -330,13 +355,102 @@ span{
     transition: 0.3s ease;
 }
 .footer .social a:hover{
-    background-color: #46324D;
+    background-color: #111;
     color: #ededed;
-    box-shadow: 0 0 15px #46324D;
+    box-shadow: 0 0 15px #111;
 }
 .footer .copyright{
     text-align: center;
     margin-top: 20px;
-    color: #46324D;
+    color: #ededed;
     font-size: 16px;
+}
+
+/* responsive deisgns */
+@media (max-width:1200px){
+    html{
+        font-size: 55%;
+    }
+}
+
+@media (max-width:991px){
+    .home{
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        padding-bottom: 5rem;
+    }
+    .home-content{
+        margin: 2rem 0 0;
+    }
+    .home-content h1{
+        font-size: 5rem;
+    }
+    .home-content h3{
+        font-size: 2.6rem;
+    }
+    .about{
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 0 2rem;
+        gap: 1rem;
+    }
+    .about-content h2{
+       text-align: center;
+    }
+    .about .btn{
+        margin-bottom: 2rem;
+    }
+    .about-img img{
+        margin: 0;
+        width: 50vw;
+        margin-top: 2rem;
+    }
+    .about-content{
+        padding: 0;
+    }
+    .projects .wrapper{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .contact form .input-box input{
+        width: 100%;
+    }
+    .footer{
+        padding: 2rem 3%;
+    }
+}
+@media (max-width:991px){
+    #menu-icon{
+        display: block;
+    }
+    .navbar{
+        position:absolute;
+        top: 100%;
+        right: -100%;
+        width: 225px;
+        min-height: 100vh;
+        background-color: #007f73;
+        display: flex;
+        flex-direction: column;
+        transition: all 0.5s ease;
+        backdrop-filter: blur(10px);
+    }
+    .navbar a{
+        display: block;
+        padding: 17px;
+        font-size: 20px;
+    }
+    .navbar.active{
+        right: 0;
+    }
+}
+@media (max-width:617px){
+    .home-image img{
+        width: 60vw;
+        margin-top: 6rem;
+    }
+    .about-img img{
+        width: 70vw;
+        margin-top: 4rem;
+    }
 }
