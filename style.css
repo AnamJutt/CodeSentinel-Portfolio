@@ -1,0 +1,342 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'poppins',sans-serif;
+    border: none;
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Poppins', 'Open Sans', sans-serif;
+    color: #333;
+    background: #fff;
+    line-height: 1.6;
+}
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 2rem 5%;
+    background-color: #46324D;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+.logo{
+    position: relative;
+    font-size: 3rem;
+    font-weight: 600;
+    color: #fff;
+    cursor: pointer;
+    text-decoration: none;
+}
+.navbar a{
+    display: inline-block;
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-left: 4rem;
+    color: #fff;
+    text-decoration: none;
+    margin-left: 35px;
+    transition: .3s ease;
+}
+.navbar a:hover{
+    color: black;
+}
+#menu-icon{
+    font-size: 3.6rem;
+    color: black;
+    cursor: pointer;
+}
+/* Home section */
+.home{
+    position: relative;
+    padding: 90px 10% 0;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    height: 100vh;
+}
+.home-image img{
+    width: 25vw;
+    border-radius: 50%;
+    box-shadow: 0 0 25px #46324D;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+.home-image img:hover{
+    box-shadow: 0 0 25px #46324D, 0 0 35px #46324D, 0 0 45px #46324D;
+}
+.home-content{
+    margin-left: 5rem;
+    max-width: 600px;
+}
+.home-content h3{
+    font-size: 3rem;
+    font-weight: 600;
+}
+.home-content h3:nth-of-type(2){
+    margin-bottom: 2rem;
+}
+span{
+    color: #46324D;
+}
+.home-content h1{
+    font-size: 6rem;
+    font-weight: 600;
+    line-height: 1.3;
+
+}
+.home-content p{
+    font-size: 1 rem;
+}
+.btn{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 1rem 2.8rem;
+    background-color: #46324D;
+    border-radius: 4rem;
+    box-shadow: none;
+    font-size: 1.4rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: #ededed;
+    transition: 0.3s ease;
+}
+.btn:hover{
+    box-shadow: 0 0 1.6rem #46324D;
+}
+
+/* ABOUT SECTION */
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    /* background-color: #46324D; */
+}
+.about-img img{
+    width: 25vw;
+    margin-right: 10rem;
+    border-radius: 50%;
+    border: 2px solid #46324D;
+    box-shadow: 0 0 25px #46324D;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+.about-img img:hover{
+     box-shadow: 0 0 25px #46324D, 0 0 35px #46324D, 0 0 45px #46324D;
+}
+.heading{
+    font-size: 5rem;
+    text-align: center;
+}
+.about-content{
+    padding: 0 4rem;
+}
+.about-content h2{
+    text-align: left;
+    line-height: 1.2;
+}
+.about-content h3{
+    font-size: 2.5rem;
+}
+.about-content p{
+    font-size: 1.3rem;
+    margin: 2rem 0 3rem;
+}
+
+/* Skills Section - Progress Bar Style */
+.skills {
+  /* background: #111; dark background for contrast */
+  color: #111;
+  padding: 5rem 10%;
+  text-align: center;
+}
+
+.skills .heading {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #111;
+}
+
+.skills-intro {
+  max-width: 700px;
+  margin: 0 auto 3rem auto;
+  font-size: 1.1rem;
+  color: #111;
+  line-height: 1.6;
+}
+
+.skills-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.skill {
+  width: 100%;
+}
+
+.skill-name {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #111;
+}
+
+.skill-bar {
+  background: #333;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 12px;
+}
+
+.skill-fill {
+  height: 100%;
+  background: aquamarine; /* accent color */
+  border-radius: 10px;
+  transition: width 1s ease;
+}
+
+/* Projects section */
+.projects{
+    margin-top: 6rem;
+    background: aquamarine;
+}
+.project-box{
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-left: 5rem;
+    margin-right: 5rem;
+}
+.projects .heading{
+    margin-top: 2rem;
+    margin-bottom: 5rem;
+}
+.project-box img{
+    width: 15rem;
+    border-radius: 5%;
+    border: 3px solid #46324D;
+    box-shadow: 0 0 15px #46324D;
+}
+.wrapper{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+.project-items{
+    max-width: 450px;
+    min-height: 400px;
+    background: #ededed;
+    border: 0.3rem solid #ededed;
+    border-radius: 2rem;
+    margin: 0 2rem;
+    margin-bottom:2rem ;
+    padding: 20px 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    color: black;
+    transition: 0.3s ease;
+}
+.project-items:hover{
+    border-color: #46324D;
+    transform: scale(1.02);
+}
+.project-items h2{
+    font-size: 1.5rem;
+}
+.project-items p{
+    font-size: 1rem;
+    text-align: center;
+}
+
+/* contact section */
+.contact{
+    background-color: #ededed;
+    margin-top: 5rem;
+}
+.contact h2{
+    margin-bottom: 3rem;
+    color: #46324D;
+}
+.contact form{
+    max-width: 70rem;
+    margin: 1rem auto;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+.contact form .input-box{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.contact form .input-box input, .contact form textarea{
+    width: 100%;
+    padding: 1.5rem;
+    font-size: 1.5rem;
+    margin: 0.7rem 0;
+    border: 0.2rem solid #46324D;
+    border-radius: 0.7rem;
+    outline: none;
+    resize: none;
+}
+.contact form .input-box input{
+    width: 49%;
+    margin: 0.7rem 0.35rem;
+}
+.contact form textarea{
+    min-height: 12rem;
+}
+.contact form .btn{
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer{
+    position: relative;
+    bottom: 0;
+    padding: 40px 0;
+    width: 100%;
+    background-color: aquamarine;
+}
+.footer .social{
+    text-align: center;
+    padding-bottom: 25px;
+    color: #46324D;
+}
+.footer .social a{
+    font-size: 25px;
+    color: #46324D;
+    width: 40px;
+    height: 40px;
+    border: 2px solid #46324D;
+    line-height: 40px;
+    display: inline-block;
+    text-align: center;
+    border-radius: 50%;
+    margin: 0 10px;
+    transition: 0.3s ease;
+}
+.footer .social a:hover{
+    background-color: #46324D;
+    color: #ededed;
+    box-shadow: 0 0 15px #46324D;
+}
+.footer .copyright{
+    text-align: center;
+    margin-top: 20px;
+    color: #46324D;
+    font-size: 16px;
+}
